@@ -7,4 +7,4 @@ Piwigo Mobile is a native Android Application for [Piwigo](http://piwigo.org).
 
 This is work in progress and not yet functional. Please stay tuned until we have something usable.
 
-Here you will find some introduction how to use the app, as well as developer information, as we hope to see active participation by the community.
+Here you will find some introduction how to [[use the app|User Guide]], as well as [[developer information|Developer Guide]], as we hope to see active participation by the community.
