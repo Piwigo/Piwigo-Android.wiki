@@ -9,13 +9,15 @@ To do this, simply create an account on github and create a new [ticket](https:/
 In case you want a feature so much and the team did not yet find the time to work on it, you should consider a source code contribution. This android app is written in Java and is planned to stay with this in the next time, to allow even newbies in android development a quick ramp-up time until the first contribution is going live. We would like to see a ticket for each significant code change to have a place to discuss ideas before you invest and potentially waste a lot of time and to have a mechanism in place to ensure that we do not duplicate effort with several people working on the same bug or feature.
 
 The contributions should be published as a [PR (Pull Request)](https://github.com/Piwigo/Piwigo-Android/pulls) and reviewed by developers of the Piwigo-Mobile team. For this, please fork the project Piwigo/Piwigo-Android into your user space on github, commit the code changes there and create a pull request against the master branch in Piwigo/Piwigo-Android.
- 
-# MVVM
-The app is developed using the Model-View-ViewModel architectural pattern.
--> TODO: describe more in detail and give some links for an introduction
 
-# Databindings
--> TODO: describe more in detail and give some links for an introduction
+# License and Copyright
+The app Piwigo-Android is licensed under the terms of the "GNU General Public License (GPL) in version 3, or (at your option) any later version of that license. By submitting code or artwork to the project by patches, pull request or any other form the authors guarantee that it is either their own work and they accept to distribute their content under this license or the contribution is (re-)distributable under the terms of this license. If not specifically marked with a dedicated copyright notice, the copyright of the source code is transfered to to Piwigo project as far as permitted by applicable law. If necessary for legal reasons the source code author(s) shall be extracted from the meta data of the version control system. Copyright notices in this project are mostly given with a reference to the year in form of xxxx-yyyy as a short cut with the meaning, that every year in the given range is a copyrightable year.
+
+# MVVM and Data Bindings
+The app is developed using the [Model-View-ViewModel architectural pattern](https://developer.android.com/topic/libraries/architecture/viewmodel), which essentially means, that we keep the business logic and the UI separated by the ViewModel sitting between them. In the view - normally the layout XML - we access the content via databinding from the view model. See [activity_login.xml](https://github.com/Piwigo/Piwigo-Android/blob/master/app/src/main/res/layout/activity_login.xml) and [LoginActivity.java](https://github.com/Piwigo/Piwigo-Android/blob/master/app/src/main/java/org/piwigo/ui/login/LoginActivity.java). In the xml we declare a variable viewModel, which is set from the activity. Dynamic content and actions are linked to methods in the view model via @={} syntax. Not always simple to debug, but we hope that finally the development and maintenance is simplified.
+
+# Dependency Injection (DI)
+Dagger 2 is used to inject dependencies. You might want to read some words about [dependency injections](https://medium.com/@harivigneshjayapalan/dagger-2-for-android-beginners-introduction-be6580cb3edb) to get some background. The main goal of using DI is to reach a good testability.
 
 # Summary and further topics
 As you have read until here, you should know the most important principles, for remaining questions, please create either an issue, or use one of the communication channels in the [README](https://github.com/Piwigo/Piwigo-Android/blob/master/README.md) to get in touch with the Piwigo-Mobile team. We are your friends and will give our best to help you having fun in contributing to this nice project. In case it feels differently, remind us of what we promised here.
