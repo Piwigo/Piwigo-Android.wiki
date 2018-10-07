@@ -10,6 +10,9 @@ In case you want a feature so much and the team did not yet find the time to wor
 
 The contributions should be published as a [PR (Pull Request)](https://github.com/Piwigo/Piwigo-Android/pulls) and reviewed by developers of the Piwigo-Mobile team. For this, please fork the project Piwigo/Piwigo-Android into your user space on github, commit the code changes there and create a pull request against the master branch in Piwigo/Piwigo-Android.
 
+# Tests
+It is good practice to include unit tests for new features or bugfixes in the pull request. Another form of testing is performed by users on a pre-release-track via google play, before we publish a final release.
+
 # License and Copyright
 The app Piwigo-Android is licensed under the terms of the "GNU General Public License (GPL) in version 3, or (at your option) any later version of that license. By submitting code or artwork to the project by patches, pull request or any other form the authors guarantee that it is either their own work and they accept to distribute their content under this license or the contribution is (re-)distributable under the terms of this license. If not specifically marked with a dedicated copyright notice, the copyright of the source code is transfered to to Piwigo project as far as permitted by applicable law. If necessary for legal reasons the source code author(s) shall be extracted from the meta data of the version control system. Copyright notices in this project are mostly given with a reference to the year in form of xxxx-yyyy as a short cut with the meaning, that every year in the given range is a copyrightable year.
 
@@ -18,6 +21,10 @@ The app is developed using the [Model-View-ViewModel architectural pattern](http
 
 # Dependency Injection (DI)
 Dagger 2 is used to inject dependencies. You might want to read some words about [dependency injections](https://medium.com/@harivigneshjayapalan/dagger-2-for-android-beginners-introduction-be6580cb3edb) to get some background. The main goal of using DI is to reach a good testability.
+
+# Roadmap and Releases
+The roadmap of Piwigo-Android is planned using [github milestones](https://github.com/Piwigo/Piwigo-Android/milestones). We intend to have milestones for the upcoming 2-4 releases and one called [Future Plans](https://github.com/Piwigo/Piwigo-Android/milestone/5). From this you can see when we plan to do what. Active development normally happens only on the next upcoming release and the later releases are "just" planning what to do in which order. Milestone [Future Plans](https://github.com/Piwigo/Piwigo-Android/milestone/5) will never be reached, it is a container for good ideas that we'd like to support once but we don't see it for the currently existing release milestones.
+Releases are created according the [[release checklist|Release Checklist]], normally in cycles of two: a beta release to add new features, perform user testing and finalize translation and a following stable release.
 
 # Summary and further topics
 As you have read until here, you should know the most important principles, for remaining questions, please create either an issue, or use one of the communication channels in the [README](https://github.com/Piwigo/Piwigo-Android/blob/master/README.md) to get in touch with the Piwigo-Mobile team. We are your friends and will give our best to help you having fun in contributing to this nice project. In case it feels differently, remind us of what we promised here.
