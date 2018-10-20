@@ -13,7 +13,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
     `git tag vX.Y.Z-beta`
     `git push origin vX.Y.Z-beta`
     (beta versions will not be included in f-droid)
-* build/Generate Signed APK (and publish it to GPlay on the beta-track) by `???`
+* build/Generate Signed AAB (and publish it to GPlay on the beta-track) by `./gradlew bundleRelease`
 * notify testers and ask them to test (not done so far)
 * wait 7-14 days for feedback, new translations and new bugs
 
@@ -28,7 +28,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
     `git push origin vX.Y.Z`
     (this tag will automatically trigger inclusion in f-droid)
 * create release notes from [github tag](https://github.com/Piwigo/Piwigo-Android/tags)
-* build/Generate Signed APK (and publish it to GPlay on the release-track) by `???`
+* build/Generate Signed AAB (and publish it to GPlay on the release-track) by `./gradlew bundleRelease`
 * create a new milestone for a new release after the latest currently planned one
 * update versionCode and versionName in app/build.gradle (to an one version code and a '-dev' suffix)
 * review the issues linked to the next milestone, put a tentative deadline to the milestone
