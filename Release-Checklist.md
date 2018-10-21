@@ -3,6 +3,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
 **Beta release**
 * check all issues associated with the next milestone
 * drop summary of changes since last revision into a file called whatsnew (not yet done so far)
+* check for needed updates in the privacy policy
 * merge latest translations (not yet done so far)
 * notify translators and ask for updates on crowdin (not yet done so far)
 * update versionCode and versionName in app/build.gradle (to an odd version code and a '-beta' suffix)
@@ -19,6 +20,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
 
 **Final release**
 * fix newly reported bugs
+* check for needed updates in the privacy policy
 * merge new translations
 * close the milestone on github
 * update versionCode and versionName in app/build.gradle (to an even version code and no '-beta' suffix)
