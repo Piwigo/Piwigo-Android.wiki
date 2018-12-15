@@ -32,6 +32,6 @@ For building a new release of Piwigo-Android we want to follow those steps:
 * create release notes from [github tag](https://github.com/Piwigo/Piwigo-Android/tags)
 * build/Generate Signed AAB (and publish it to GPlay on the release-track) by `./gradlew bundleRelease`
 * create a new milestone for a new release after the latest currently planned one
-* update versionCode and versionName in app/build.gradle (to an one version code and a '-dev' suffix)
+* update versionCode and versionName in app/build.gradle (to an odd version code and a '-dev' suffix)
 * review the issues linked to the next milestone, put a tentative deadline to the milestone
 * assign issues of the next release to developers and get started with what is left
