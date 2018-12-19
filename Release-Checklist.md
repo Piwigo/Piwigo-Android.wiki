@@ -30,6 +30,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
     `git push origin vX.Y.Z`
     (this tag will automatically trigger inclusion in f-droid)
 * create release notes from [github tag](https://github.com/Piwigo/Piwigo-Android/tags)
+* publish updates on the GPlay content `./gradlew publishReleaseListing`
 * Generate Signed AAB and publish it to GPlay on the beta-track by `./gradlew publishReleaseBundle`
 * manually shift it to production in Play Console
 * create a new milestone for a new release after the latest currently planned one
