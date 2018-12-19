@@ -2,13 +2,13 @@ For building a new release of Piwigo-Android we want to follow those steps:
 
 **Beta release**
 * check all issues associated with the next milestone
-* drop summary of changes since last revision into a file called whatsnew (not yet done so far)
+* drop summary of changes since last revision into a file called whatsnew or release_notes/en-US/default.txt?
 * check for needed updates in the privacy policy
-* merge latest translations (not yet done so far)
-* notify translators and ask for updates on crowdin (not yet done so far)
+* merge latest translations
+* notify translators and ask for updates on crowdin
 * update versionCode and versionName in app/build.gradle (to an odd version code and a '-beta' suffix)
 * check for needed updates in [[User Guide]]
-* create new screenshots (not yet done so far)
+* create new screenshots and put them into /app/src/main/play/listings/en-US/graphics/
 * update translations in crowdin (what we can translate ourselves)
 * create a tag
     `git tag vX.Y.Z-beta`
