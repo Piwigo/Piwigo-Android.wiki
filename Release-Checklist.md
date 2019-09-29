@@ -12,7 +12,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
 * update translations in crowdin (what we can translate ourselves)
 * create a tag
     `git tag vX.Y.Z-beta`
-    `git push origin vX.Y.Z-beta`
+    `git push upstream vX.Y.Z-beta`
     (beta versions will not be included in f-droid)
 * Generate Signed AAB and publish it to GPlay on the beta-track by `./gradlew publishReleaseBundle`
 * [notify testers](https://piwigo.org/forum/viewforum.php?id=8) and ask them to test
@@ -27,7 +27,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
 * create new screenshots (if relevant translations done)
 * create a tag
     `git tag vX.Y.Z`
-    `git push origin vX.Y.Z`
+    `git push upstream vX.Y.Z`
     (this tag will automatically trigger inclusion in f-droid)
 * create release notes from [github tag](https://github.com/Piwigo/Piwigo-Android/tags)
 * publish updates on the GPlay content `./gradlew publishReleaseListing`
