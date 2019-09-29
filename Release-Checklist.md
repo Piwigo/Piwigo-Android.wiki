@@ -14,6 +14,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
     `git tag vX.Y.Z-beta`
     `git push upstream vX.Y.Z-beta`
     (beta versions will not be included in f-droid)
+* create [new release notes](https://github.com/Piwigo/Piwigo-Android/releases) from [github tag](https://github.com/Piwigo/Piwigo-Android/tags) 
 * Generate Signed AAB and publish it to GPlay on the beta-track by `./gradlew publishReleaseBundle`
 * [notify testers](https://piwigo.org/forum/viewforum.php?id=8) and ask them to test
 * wait 7-14 days for feedback, new translations and new bugs
@@ -29,7 +30,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
     `git tag vX.Y.Z`
     `git push upstream vX.Y.Z`
     (this tag will automatically trigger inclusion in f-droid)
-* create release notes from [github tag](https://github.com/Piwigo/Piwigo-Android/tags)
+* create [new release notes](https://github.com/Piwigo/Piwigo-Android/releases) from [github tag](https://github.com/Piwigo/Piwigo-Android/tags) 
 * publish updates on the GPlay content `./gradlew publishReleaseListing`
 * Generate Signed AAB and publish it to GPlay on the beta-track by `./gradlew publishReleaseBundle`
 * manually shift it to production in Play Console
