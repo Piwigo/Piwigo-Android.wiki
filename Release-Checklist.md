@@ -22,7 +22,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
 **Final release**
 * fix newly reported bugs
 * check for needed updates in the privacy policy
-* merge new translations
+* merge new translations (and remove translations that are too incomplete)
 * close the milestone on github
 * update versionCode and versionName in app/build.gradle (to an even version code and no '-beta' suffix)
 * create new screenshots (if relevant translations done)
