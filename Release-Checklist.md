@@ -2,6 +2,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
 
 **Beta release**
 * check all issues associated with the next milestone
+* check all issues not associated with any milestone
 * drop summary of changes since last revision into release_notes/en-US/default.txt
 * check for needed updates in the privacy policy (new permissions?, new privacy-related features?)
 * merge latest translations
@@ -21,6 +22,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
 
 **Final release**
 * fix newly reported bugs
+* check all issues not associated with any milestone
 * check for needed updates in the privacy policy
 * merge new translations (and remove translations that are too incomplete)
 * close the milestone on github
