@@ -5,6 +5,7 @@ For building a new release of Piwigo-Android we want to follow those steps:
 * check all issues not associated with any milestone
 * drop summary of changes since last revision into release_notes/en-US/default.txt
 * check for needed updates in the privacy policy (new permissions?, new privacy-related features?)
+* check if the database scheme changed and there is a robust upgrader in place
 * merge latest translations
 * notify translators and ask for updates on crowdin
 * update versionCode and versionName in app/build.gradle (to an odd version code and a '-beta' suffix)
